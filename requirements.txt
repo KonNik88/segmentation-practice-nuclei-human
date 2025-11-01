@@ -1,0 +1,8 @@
+torch>=2.5
+torchvision>=0.20
+albumentations>=2.0
+pycocotools
+segmentation-models-pytorch
+mlflow
+opencv-python
+ultralytics
